@@ -1,0 +1,99 @@
+body {
+    background-color: #0B0B1A;
+    color: #FFFFFF;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    text-align: center;
+}
+
+.container {
+    max-width: 700px;
+}
+
+h1 {
+    color: #C8A2FF;
+    font-size: 60px;
+    margin-bottom: 20px;
+    text-shadow: 0 0 15px rgba(200, 162, 255, 0.5);
+}
+
+p {
+    color: #F8F8FF;
+    font-size: 24px;
+    line-height: 1.8;
+}
+button {
+    margin-top: 40px;
+    padding: 15px 35px;
+    font-size: 20px;
+    border: none;
+    border-radius: 50px;
+    background: #C8A2FF;
+    color: white;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 0 20px rgba(200,162,255,0.5);
+}
+
+button:hover {
+    background: #D8B4FE;
+    transform: scale(1.05);
+    box-shadow: 0 0 30px rgba(216,180,254,0.8);
+}
+#title,
+#line1,
+#line2,
+#line3,
+#line4 {
+    opacity: 0;
+    transition: opacity 1.5s ease;
+}
+#continueBtn {
+    opacity: 0;
+    transition: opacity 1.5s ease;
+}
+.caption {
+    text-align: center;
+    font-size: 18px;
+    color: #ffd6f0;
+    margin-top: 20px;
+    line-height: 1.6;
+}
+.caption {
+    text-align: center;
+    font-size: 18px;
+    color: #ffd6f0;
+    margin-top: 20px;
+    line-height: 1.6;
+    transition: opacity 1.5s ease;
+}
+#playVoiceBtn{
+    background:#ff4d88;
+    color:white;
+    border:none;
+    padding:15px 35px;
+    font-size:20px;
+    border-radius:40px;
+    cursor:pointer;
+    transition:0.3s;
+    font-weight:bold;
+}
+
+#playVoiceBtn:hover{
+    transform:scale(1.08);
+    background:#ff1f6b;
+}
+
+#voiceTitle{
+    color:white;
+    margin-bottom:20px;
+    font-size:24px;
+}
+
+#voiceMessage{
+    width:320px;
+}
